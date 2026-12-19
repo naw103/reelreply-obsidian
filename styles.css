@@ -1,0 +1,84 @@
+/* ReelReply settings. Obsidian theme variables only, so it follows the user's theme. */
+
+.reelreply-settings .reelreply-privacy {
+	padding: var(--size-4-3) var(--size-4-4);
+	margin-bottom: var(--size-4-4);
+	border-radius: var(--radius-m);
+	background-color: var(--background-secondary);
+}
+
+.reelreply-settings .reelreply-privacy p {
+	margin: 0 0 var(--size-4-2);
+}
+
+.reelreply-settings .reelreply-privacy p:last-child {
+	margin-bottom: 0;
+}
+
+.reelreply-settings .reelreply-connected::before {
+	content: "";
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	margin-right: var(--size-4-2);
+	border-radius: 50%;
+	background-color: var(--color-green);
+	vertical-align: middle;
+}
+
+.reelreply-settings .reelreply-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+	padding: 0 0 var(--size-4-4);
+}
+
+.reelreply-settings .reelreply-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-4-1);
+	padding: var(--size-2-1) var(--size-4-2);
+	border-radius: var(--radius-l);
+	background-color: var(--background-modifier-hover);
+	font-size: var(--font-ui-small);
+}
+
+.reelreply-settings .reelreply-chip-remove {
+	padding: 0 var(--size-2-1);
+	height: auto;
+	box-shadow: none;
+	background: transparent;
+	color: var(--text-muted);
+	cursor: pointer;
+}
+
+.reelreply-settings .reelreply-chip-remove:hover {
+	color: var(--text-normal);
+}
+
+.reelreply-settings .reelreply-muted {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.reelreply-settings .reelreply-error {
+	color: var(--text-error);
+}
+
+.reelreply-settings .reelreply-invalid {
+	border-color: var(--text-error);
+}
+
+.reelreply-settings .reelreply-details summary {
+	cursor: pointer;
+	color: var(--text-muted);
+}
+
+.reelreply-settings .reelreply-list {
+	max-height: 240px;
+	overflow-y: auto;
+	margin: var(--size-4-2) 0;
+	padding-left: var(--size-4-6);
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-small);
+}

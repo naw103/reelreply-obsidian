@@ -1,0 +1,10 @@
+{
+	"id": "reelreply",
+	"name": "ReelReply",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Share the notes you choose with ReelReply so your replies know what you know.",
+	"author": "ReelReply",
+	"authorUrl": "https://reelreply.ai",
+	"isDesktopOnly": false
+}
