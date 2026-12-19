@@ -4,6 +4,13 @@ Share the notes you choose with ReelReply, so your replies can draw on what you 
 
 Obsidian vaults are local files, so this plugin pushes notes to ReelReply; ReelReply never reaches into your vault.
 
+## Before you install
+
+- **Account required.** You need a ReelReply account at [reelreply.ai](https://reelreply.ai).
+- **Paid plan required.** Connected sources, including this plugin, need ReelReply Pro (or invite bonus credits that haven't expired). See [reelreply.ai/pricing](https://reelreply.ai/pricing).
+- **Network use.** The plugin only talks to ReelReply at `https://reelreply.ai` (or the address you set under Advanced). It sends the notes you confirm, asks ReelReply to delete notes you stop sharing, and checks the connection and limits. ReelReply then sends the note text to OpenAI to build the summary used in your replies. The plugin contacts no other service and has no telemetry or ads.
+- **Privacy.** How ReelReply stores and uses your notes: [reelreply.ai/privacy](https://reelreply.ai/privacy).
+
 ## What gets sent
 
 - **Nothing, until you choose.** Pick folders, tags or both in the plugin settings. You'll see the list of notes that will be sent and press Confirm before anything leaves your device. If you change your choice, you confirm again.
